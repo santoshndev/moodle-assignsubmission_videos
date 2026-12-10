@@ -72,7 +72,7 @@ final class locallib_test extends \advanced_testcase {
             'mimetype' => 'video/mp4',
         ], 'second test video data');
 
-        $plugin = $assign->get_submission_plugin_by_type('video');
+        $plugin = $assign->get_submission_plugin_by_type('videos');
         $this->assertFalse($plugin->submission_is_empty((object)['video_filemanager' => $draftitemid]));
         $plugin->save($submission, (object)['video_filemanager' => $draftitemid]);
 
@@ -114,7 +114,7 @@ final class locallib_test extends \advanced_testcase {
             'filename' => 'not-a-video.txt',
         ], 'not a video');
 
-        $plugin = $assign->get_submission_plugin_by_type('video');
+        $plugin = $assign->get_submission_plugin_by_type('videos');
         $this->expectException(\moodle_exception::class);
         $plugin->save($submission, (object)['video_filemanager' => $draftitemid]);
     }

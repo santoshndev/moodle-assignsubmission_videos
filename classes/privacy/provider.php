@@ -91,7 +91,7 @@ class provider implements
             return;
         }
 
-        $plugin = $exportdata->get_assign()->get_plugin_by_type('assignsubmission', 'video');
+        $plugin = $exportdata->get_assign()->get_plugin_by_type('assignsubmission', 'videos');
         $files = $plugin->get_files($exportdata->get_pluginobject(), new \stdClass());
         foreach ($files as $file) {
             writer::with_context($exportdata->get_context())->export_file($exportdata->get_subcontext(), $file);
