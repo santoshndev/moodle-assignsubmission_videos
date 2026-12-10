@@ -36,7 +36,7 @@ final class locallib_test extends \advanced_testcase {
     /**
      * Verify uploads are saved and exposed as playable videos to graders.
      *
-     * @covers \assign_submission_video
+     * @covers \assign_submission_videos
      */
     public function test_video_submission_is_saved_rendered_and_removed(): void {
         $this->resetAfterTest();
@@ -93,7 +93,7 @@ final class locallib_test extends \advanced_testcase {
     /**
      * Ensure a non-video file cannot be saved through a direct plugin call.
      *
-     * @covers \assign_submission_video::save
+     * @covers \assign_submission_videos::save
      */
     public function test_non_video_submission_file_is_rejected(): void {
         $this->resetAfterTest();

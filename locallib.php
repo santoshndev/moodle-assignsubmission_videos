@@ -30,7 +30,7 @@ use core_external\external_value;
  * @package   assignsubmission_videos
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class assign_submission_video extends assign_submission_plugin {
+class assign_submission_videos extends assign_submission_plugin {
     /**
      * Return the plugin name.
      *
